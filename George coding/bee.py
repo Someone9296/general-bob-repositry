@@ -45,7 +45,7 @@ def update():
 
     flower_collected = bee.colliderect(flower)
     if flower_collected:
-        score = score + 100
+        score = score + 10000000
         place_flower()
 
 clock.schedule(time_up,60.0)
